@@ -38,7 +38,7 @@
 
 ## Нейросеть — прямо на странице
 
-Новое в 1.0.3. Включите чат в окне расширения и подключите свой ключ — окно чата откроется рядом с тестом или лекцией. «Тест · TXT» и «Тест · ZIP» прикладывают весь тест одним нажатием, свои файлы — перетаскиванием. Номера вопросов в ответе — кнопки: нажали, и страница перешла к вопросу. Ответ нейросети раскладывается по вопросам — у каждого видно, что она предложила, а решаете вы.
+Включите чат в окне расширения и подключите свой ключ — окно чата откроется рядом с тестом или лекцией. «Приложить тест: ZIP · TXT» добавляет весь тест одним нажатием, свои файлы — перетаскиванием. Номера вопросов в ответе — кнопки: нажали, и страница перешла к вопросу. Ответ нейросети раскладывается по вопросам — у каждого видно, что она предложила, а решаете вы.
 
 - **Любая нейросеть по своему ключу:** ChatGPT, Claude, Gemini, DeepSeek, Qwen, GigaChat, YandexGPT, Grok, OpenRouter и другие, Ollama и LM Studio на своём компьютере. Вставили ключ — расширение само поймёт, чей он.
 - **Без VPN.** Claude, Gemini, ChatGPT и другие нейросети, которые из России напрямую не отвечают, работают через нашу прослойку. Она только передаёт запрос и ответ: ничего не хранит и не записывает.
@@ -192,7 +192,7 @@
 - Shows your ✓ and ✗ next to answers in the attempt review.
 - Copies a question with its diagram as a single image; exports images as a ZIP.
 - Keeps questions available even after the review is closed.
-- New in 1.0.3: an optional AI chat right on the quiz page with your own key (ChatGPT, Claude, Gemini, DeepSeek, GigaChat and more; providers unreachable from Russia work through a stateless relay), the AI's suggestions shown next to the questions, and the key synced across computers via your site account.
+- An optional AI chat right on the quiz page with your own key (ChatGPT, Claude, Gemini, DeepSeek, GigaChat and more; providers unreachable from Russia work through a stateless relay), the AI's suggestions shown next to the questions, and the key synced across computers via your site account.
 - A calm reminder before submitting if the quiz was finished much faster than usual.
 - No analytics, no ads. Everything stays in your browser; only what you send in the chat goes to the AI provider you chose.
 
@@ -200,4 +200,4 @@ Available in the [Chrome Web Store](https://chromewebstore.google.com/detail/dmk
 
 </details>
 
-<sub>еКонспект — независимый проект. Он не связан с владельцами сайта электронных курсов и с Moodle Pty Ltd и не одобрен ими. Исходный код в этом репозитории не публикуется.</sub>
+<sub>еКонспект — независимый проект. Он не связан с владельцами сайта электронных курсов и с Moodle Pty Ltd и не одобрен ими. Исходный код в этом репозитории не публикуется. © 2026 achiimindkit, все права защищены.</sub>
